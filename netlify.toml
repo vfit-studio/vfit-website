@@ -6,6 +6,13 @@
 [functions]
   node_bundler = "esbuild"
 
+# Send the netlify.app copy to the real domain so it never shows up in search
+[[redirects]]
+  from = "https://vfit-studio.netlify.app/*"
+  to = "https://valdalfit.com.au/:splat"
+  status = 301
+  force = true
+
 [[redirects]]
   from = "/lounge"
   to = "/lounge.html"
